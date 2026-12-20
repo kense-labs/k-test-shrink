@@ -1,6 +1,6 @@
 # k-test-shrink
 
-K0851 · 反例缩减 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K0851 · 反例缩减 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 反例最小化缩减器，基于有界二分搜索在给定失败阈值下将非负失败样本收敛至最小反例并记录缩减步数。
 
@@ -11,7 +11,7 @@ K0851 · 反例缩减 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import test_shrink;`：
 
 ```sh
-k add kense-labs/k-test-shrink --version "^0.1.0"
+k add kense-labs/k-test-shrink --version "^0.1.1"
 k lock
 k audit
 ```
