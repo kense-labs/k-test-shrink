@@ -1,7 +1,7 @@
 namespace test_shrink;
 
 import std;
-import .internal.core;
+import .internal.test_shrink_core;
 
 struct ShrinkResult {
     ok:      bool = false,
@@ -28,7 +28,7 @@ fn shrink_case(initial: i64, fail_threshold: i64, max_steps: i64) -> ShrinkResul
     var hi = initial;
     var steps: i64 = 0;
     while lo < hi && steps < max_steps {
-        let mid = core::midpoint(lo, hi);
+        let mid = test_shrink_core::midpoint(lo, hi);
         steps += 1;
         if mid >= fail_threshold {
             hi = mid;

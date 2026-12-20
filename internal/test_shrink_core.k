@@ -1,4 +1,4 @@
-namespace core;
+namespace test_shrink_core;
 
 import std;
 
